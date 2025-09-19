@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breath</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Breath</h1>
+    <div id="container">
+        <div id="stats">
+            <div id="stats-container">
+                <div>Total Distance: <span id="total-distance">1200</span></div>
+                <div>Current Position: <span id="current-position">0</span></div>
+                <div>Distance to End: <span id="distance-to-end">1200</span></div>
+                <div>Total Time: <span id="total-time">0</span></div>
+            </div>
+        </div>
+        <div id="box-container"></div>
+        <div class="start-point box">Push Me</div>
+        <div class="x-axis"></div>
+        <div class="end-point box">End</div>
+    </div>
+    <div class="controls" id="controls">
+        <button id="start-button" onclick="start()">Start</button>
+        <button id="pause-button" onclick="pause()">Pause</button>
+        <button id="reset-button" onclick="reset()">Reset</button>
+    </div>
+    </div>
+</body>
+</html>
